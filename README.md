@@ -11,7 +11,7 @@ public/
   _headers                        security headers (Cloudflare Pages)
   _redirects                      old /mega-game-break/ links → /mega-puzzle-break/
   assets/                         styles.css, site.js, favicon, app icons
-  gem-coloring/                   Diamond Painting: Gem Coloring
+  gem-coloring/                   Diamond Painting: Gem Art
     privacy/  terms/  delete-account/
   taskquests/                     TaskQuests Planner & Randomizer
     privacy/  terms/  delete-account/
@@ -42,9 +42,9 @@ app's Google Play listing (Privacy policy and Data deletion fields).
 The form doesn't send anything to this website. It opens the visitor's email app
 with a deletion request addressed to that app's support email, so no backend is needed.
 
-## Gem Coloring pack admin (`/gem-coloring/admin/`)
+## Gem Art pack admin (`/gem-coloring/admin/`)
 
-The page for uploading picture packs to Diamond Painting: Gem Coloring. It isn't
+The page for uploading picture packs to Diamond Painting: Gem Art. It isn't
 linked from anywhere and is hidden from search engines. Only the admin accounts
 listed in that app's repo can sign in and change anything.
 
@@ -57,7 +57,7 @@ rebuilding it there, replace `public/gem-coloring/admin/` with the new
 
 | App | Email |
 | --- | --- |
-| Studio, Gem Coloring, Pattern Maker, The Traitor Word | support@p1x3lp3rf3ctstudios.com |
+| Studio, Gem Art, Pattern Maker, The Traitor Word | support@p1x3lp3rf3ctstudios.com |
 | TaskQuests Planner & Randomizer | support@task-quests.com |
 | Safekeeping | support@safekeepingvault.app |
 
